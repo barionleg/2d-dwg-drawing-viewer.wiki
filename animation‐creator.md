@@ -2,7 +2,7 @@
 ](https://github.com/barionleg/animation-creator/wiki/Home)
 
 
-https://barionleg.github.io/animation-creator/animation_creator.html
+https://barionleg.github.io/animation-creator/animation_creator.html?viewer=SCS&instance=microengine
 
 ![image](https://github.com/user-attachments/assets/40d2431e-4ed1-49d9-9023-2c93e157f256)
 
